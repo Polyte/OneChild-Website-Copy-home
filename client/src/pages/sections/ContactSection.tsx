@@ -6,7 +6,7 @@ export const ContactSection = (): JSX.Element => {
     <section className="w-full relative">
       {/* Background Image */}
       <div 
-        className="absolute inset-0 w-full h-[870px] bg-cover bg-center bg-no-repeat"
+        className="absolute inset-0 w-full h-[870px] bg-cover bg-top bg-no-repeat"
         style={{
           backgroundImage: "url('/figmaAssets/s02-img01.svg')"
         }}
