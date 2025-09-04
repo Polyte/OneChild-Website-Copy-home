@@ -8,7 +8,7 @@ export const ContactSection = (): JSX.Element => {
       <div 
         className="absolute inset-0 w-full h-[870px] bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: "url('/figmaAssets/vector-4.svg')"
+          backgroundImage: "url('/figmaAssets/s02-img01.svg')"
         }}
       />
       
