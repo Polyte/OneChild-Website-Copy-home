@@ -54,19 +54,64 @@ export const Home = (): JSX.Element => {
             </section>
 
             {/* Footer */}
-            <footer className="w-full bg-gray-900 text-white p-8 flex-shrink-0">
-              <div className="max-w-6xl mx-auto">
-                <div className="flex flex-col md:flex-row justify-between items-center">
-                  <div className="mb-4 md:mb-0">
-                    <img className="w-24 h-6" alt="One child logo" src="/attached_assets/90_992_1756990882161.png" />
+            <footer className="w-full bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 text-gray-800 flex-shrink-0">
+              {/* Main Footer Content */}
+              <div className="px-8 py-12">
+                <div className="max-w-6xl mx-auto">
+                  {/* Logo and Social Icons */}
+                  <div className="flex flex-col items-center mb-8">
+                    <div className="flex items-center mb-6">
+                      <img className="w-32 h-16" alt="One child logo" src="/attached_assets/90_992_1756990882161.png" />
+                    </div>
+                    
+                    {/* Social Icons */}
+                    <div className="flex space-x-4 mb-8">
+                      <div className="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center">
+                        <span className="text-white text-sm">f</span>
+                      </div>
+                      <div className="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center">
+                        <span className="text-white text-sm">in</span>
+                      </div>
+                      <div className="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center">
+                        <span className="text-white text-sm">@</span>
+                      </div>
+                      <div className="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center">
+                        <span className="text-white text-sm">▶</span>
+                      </div>
+                    </div>
                   </div>
-                  <div className="text-center md:text-right">
-                    <p className="text-sm text-gray-300">
-                      OneChild Campaign - Supporting children worldwide
-                    </p>
-                    <p className="text-xs text-gray-400 mt-2">
-                      © 2024 OneChild. All rights reserved.
-                    </p>
+
+                  {/* Navigation and Copyright */}
+                  <div className="border-t border-gray-700 pt-6">
+                    <div className="flex flex-col md:flex-row justify-between items-center mb-6">
+                      {/* Navigation Links */}
+                      <nav className="flex flex-wrap justify-center md:justify-start space-x-6 mb-4 md:mb-0">
+                        <a href="#" className="text-gray-700 hover:text-gray-900 text-sm">Contact</a>
+                        <a href="#" className="text-gray-700 hover:text-gray-900 text-sm">News</a>
+                        <a href="#" className="text-gray-700 hover:text-gray-900 text-sm">Events</a>
+                        <a href="#" className="text-gray-700 hover:text-gray-900 text-sm">Newsletter</a>
+                        <a href="#" className="text-gray-700 hover:text-gray-900 text-sm">Terms of use</a>
+                        <a href="#" className="text-gray-700 hover:text-gray-900 text-sm">Policies</a>
+                      </nav>
+                      
+                      {/* Copyright */}
+                      <p className="text-gray-700 text-sm">© 2025 Holanathi (Pty) Ltd.</p>
+                    </div>
+
+                    {/* Newsletter Subscription */}
+                    <div className="flex flex-col md:flex-row justify-between items-center">
+                      <p className="text-gray-700 text-sm mb-4 md:mb-0">Get the latest news and more by subscribing to our newsletter.</p>
+                      <div className="flex">
+                        <input 
+                          type="email" 
+                          placeholder="Your email" 
+                          className="px-4 py-2 border-b border-gray-700 bg-transparent text-gray-800 placeholder-gray-600 focus:outline-none focus:border-gray-900 mr-4"
+                        />
+                        <button className="bg-gray-800 text-white px-6 py-2 rounded hover:bg-gray-900 transition-colors">
+                          Subscribe
+                        </button>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
