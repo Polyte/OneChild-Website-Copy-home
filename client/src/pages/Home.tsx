@@ -15,7 +15,7 @@ export const Home = (): JSX.Element => {
           <img
             className="w-[65px] h-full object-cover"
             alt="Left bar"
-            src="/figmaAssets/left-bar.svg"
+            src="/figmaAssets/polygon-1.svg"
           />
         </aside>
 
