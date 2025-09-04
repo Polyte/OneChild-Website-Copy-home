@@ -8,12 +8,12 @@ export const ImpactSection = (): JSX.Element => {
       <ScrollArea className="w-full h-full">
         <div className="flex w-[4197px] h-[870px]">
           <div className="w-[1220px] h-[800px] mt-[35px] flex-shrink-0">
-            <img className="w-full h-full object-cover" alt="Vid" />
+            <img className="w-full h-full object-cover" alt="Vid" src="/figmaAssets/hero-video.svg" />
           </div>
 
           <div className="w-[2886px] h-[870px] bg-off-white flex-shrink-0 relative">
             <div className="absolute w-[862px] h-[580px] top-0 left-[357px]">
-              <img className="w-full h-full object-cover" alt="Img" />
+              <img className="w-full h-full object-cover" alt="Img" src="/figmaAssets/s02-img01.svg" />
             </div>
 
             <div className="absolute w-[335px] top-[63px] left-[1577px]">
@@ -35,11 +35,13 @@ export const ImpactSection = (): JSX.Element => {
             <img
               className="absolute w-36 h-[18px] top-[656px] left-[1577px]"
               alt="Holanathi"
+              src="/figmaAssets/holanathi-01.svg"
             />
 
             <img
               className="absolute w-[438px] h-[500px] top-[78px] left-[2228px]"
               alt="Ill"
+              src="/figmaAssets/sec04-ill11.svg"
             />
 
             <div className="absolute w-[230px] h-[75px] top-[626px] left-[2443px]">
