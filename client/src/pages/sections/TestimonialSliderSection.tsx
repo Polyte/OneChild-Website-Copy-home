@@ -7,6 +7,8 @@ export const TestimonialSliderSection = (): JSX.Element => {
   return (
     <section className="w-full bg-off-white">
       <div className="flex flex-col min-h-[870px]">
+        {/* White background area */}
+        <div className="bg-white h-[120px]"></div>
 
         <div className="flex-1 flex flex-col items-center justify-center px-4 bg-black">
           <div className="w-full max-w-[1440px] h-[651px] relative">
