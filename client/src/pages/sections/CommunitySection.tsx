@@ -11,7 +11,7 @@ const contentBlocks = [
     description:
       "A child who makes you smile without even trying. He loves running around barefoot, drawing with broken crayons, and asking many many questions.",
     videoSrc: "",
-    position: "left-[145px] top-[145px]",
+    position: "left-[145px] top-[200px]",
     width: "w-[517px]",
   },
   {
@@ -44,6 +44,11 @@ const contentBlocks = [
 
 const images = [
   {
+    src: "/figmaAssets/sec04-ill01.svg",
+    alt: "Meet Unathi image",
+    className: "w-[400px] h-[300px] top-[200px] left-[750px]",
+  },
+  {
     src: "/figmaAssets/hero-video.svg",
     alt: "S vid",
     className: "w-[1150px] h-[580px] top-[145px] left-[1579px]",
@@ -73,6 +78,16 @@ const images = [
     src: "/figmaAssets/sec04-ill09.svg",
     alt: "S img",
     className: "w-[429px] h-[580px] top-[145px] left-[6340px]",
+  },
+  {
+    src: "/figmaAssets/sec04-ill10.svg",
+    alt: "S img",
+    className: "w-[429px] h-[580px] top-[145px] left-[6920px]",
+  },
+  {
+    src: "/figmaAssets/sec04-ill11.svg",
+    alt: "S img",
+    className: "w-[429px] h-[580px] top-[145px] left-[7500px]",
   },
   {
     src: "/figmaAssets/vector-4.svg",
@@ -162,18 +177,6 @@ export const CommunitySection = (): JSX.Element => {
               </div>
             ))}
 
-            <div className="absolute w-[1123px] h-[580px] top-[145px] left-[6769px]">
-              <img
-                className="absolute w-[420px] h-[580px] top-0 left-[703px]"
-                alt="S vid"
-                src="/figmaAssets/hero-video.svg"
-              />
-              <img
-                className="absolute w-[706px] h-[580px] top-0 left-0"
-                alt="S img"
-                src="/figmaAssets/vector.svg"
-              />
-            </div>
 
             {captions.map((caption, index) => (
               <p
