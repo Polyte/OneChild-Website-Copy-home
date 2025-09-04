@@ -30,6 +30,10 @@ export const Home = (): JSX.Element => {
           <div className="h-full overflow-y-auto overflow-x-hidden">
             {/* Sections in order from image */}
             <section className="w-full h-[870px] flex-shrink-0">
+              <ImpactSection />
+            </section>
+
+            <section className="w-full h-[870px] flex-shrink-0">
               <TestimonialSliderSection />
             </section>
 
@@ -47,10 +51,6 @@ export const Home = (): JSX.Element => {
 
             <section className="w-full h-[870px] flex-shrink-0">
               <ContactSection />
-            </section>
-
-            <section className="w-full h-[870px] flex-shrink-0">
-              <ImpactSection />
             </section>
 
             {/* Footer */}
