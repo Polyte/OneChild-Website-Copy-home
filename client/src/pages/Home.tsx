@@ -23,7 +23,7 @@ export const Home = (): JSX.Element => {
         <div className="flex-1 ml-[65px] relative h-full overflow-hidden">
           {/* Fixed Logo with Glassmorphism */}
           <div className="fixed top-5 right-[34px] z-30 backdrop-blur-md bg-white/20 border border-white/30 rounded-2xl p-3 shadow-lg">
-            <img className="w-32 h-8" alt="One child logo" src="/attached_assets/90_992_1756990882161.png" />
+            <img className="w-32 h-8" alt="One child logo" src="/figmaAssets/onechild-logo.svg" />
           </div>
 
           {/* Scrollable Sections Container */}
