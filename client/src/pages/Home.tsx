@@ -61,7 +61,7 @@ export const Home = (): JSX.Element => {
                   {/* Logo and Social Icons */}
                   <div className="flex flex-col items-center mb-8">
                     <div className="flex items-center mb-6">
-                      <img className="w-32 h-16" alt="One child logo" src="/attached_assets/90_992_1756990882161.png" />
+                      <img className="w-48 h-24" alt="One child logo" src="/figmaAssets/onechild-logo.svg" />
                     </div>
                     
                     {/* Social Icons */}
