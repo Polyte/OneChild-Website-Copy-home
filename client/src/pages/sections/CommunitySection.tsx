@@ -166,10 +166,12 @@ export const CommunitySection = (): JSX.Element => {
               <img
                 className="absolute w-[420px] h-[580px] top-0 left-[703px]"
                 alt="S vid"
+                src="/figmaAssets/hero-video.svg"
               />
               <img
                 className="absolute w-[706px] h-[580px] top-0 left-0"
                 alt="S img"
+                src="/figmaAssets/vector.svg"
               />
             </div>
 

@@ -54,7 +54,7 @@ export const StoriesSection = (): JSX.Element => {
     },
     {
       type: "image",
-      content: <img className="w-[974px] h-[726px]" alt="S img" />,
+      content: <img className="w-[974px] h-[726px]" alt="S img" src="/figmaAssets/s02-img01.svg" />,
     },
     {
       type: "quote",
@@ -71,6 +71,7 @@ export const StoriesSection = (): JSX.Element => {
           <img
             className="absolute w-[415px] h-[580px] top-0 left-0"
             alt="Clip path group"
+            src="/figmaAssets/holanathi-02.svg"
           />
         </div>
       ),
@@ -100,6 +101,7 @@ export const StoriesSection = (): JSX.Element => {
               <img
                 className="absolute w-[974px] h-[726px] top-0 left-[956px]"
                 alt="S img"
+                src="/figmaAssets/sec04-ill07.svg"
               />
               <div className="absolute w-[1024px] h-[473px] top-[146px] left-0">
                 {storyPanels[2].content}
@@ -112,6 +114,7 @@ export const StoriesSection = (): JSX.Element => {
               <img
                 className="absolute w-[1399px] h-[766px] top-0 left-0"
                 alt="S img"
+                src="/figmaAssets/vector-4.svg"
               />
             </CardContent>
           </Card>

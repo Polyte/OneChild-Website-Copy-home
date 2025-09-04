@@ -169,6 +169,7 @@ export const VideoSection = (): JSX.Element => {
                       <img
                         className="absolute w-[165px] h-[182px] top-7 left-[37px]"
                         alt="Group"
+                        src={card.image}
                       />
                     </div>
                   </CardContent>
@@ -188,26 +189,31 @@ export const VideoSection = (): JSX.Element => {
               <img
                 className="absolute w-[403px] h-[193px] top-[366px] left-[3668px]"
                 alt="Sec ill"
+                src="/figmaAssets/sec04-ill07.svg"
               />
 
               <img
                 className="absolute w-[282px] h-[426px] top-[174px] left-[3239px]"
                 alt="Sec ill"
+                src="/figmaAssets/sec04-ill08.svg"
               />
 
               <img
                 className="absolute w-[259px] h-[303px] top-[289px] left-[2817px]"
                 alt="Sec ill"
+                src="/figmaAssets/sec04-ill09.svg"
               />
 
               <img
                 className="absolute w-[265px] h-[267px] top-[333px] left-[2382px]"
                 alt="Sec ill"
+                src="/figmaAssets/sec04-ill10.svg"
               />
 
               <img
                 className="absolute w-[473px] h-[517px] top-[94px] left-[1916px]"
                 alt="Sec ill"
+                src="/figmaAssets/sec04-ill11.svg"
               />
 
               {/* Main Headline */}
