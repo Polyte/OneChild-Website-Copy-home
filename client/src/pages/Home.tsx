@@ -23,7 +23,7 @@ export const Home = (): JSX.Element => {
         <div className="flex-1 ml-[65px] relative h-full overflow-hidden">
           {/* Fixed Logo */}
           <div className="fixed top-5 right-[34px] z-30">
-            <img className="w-32 h-8" alt="One child logo" src="/attached_assets/90_992_1756989322896.png" />
+            <img className="w-32 h-8" alt="One child logo" src="/attached_assets/90_992_1756990716068.png" />
           </div>
 
           {/* Scrollable Sections Container */}
@@ -58,7 +58,7 @@ export const Home = (): JSX.Element => {
               <div className="max-w-6xl mx-auto">
                 <div className="flex flex-col md:flex-row justify-between items-center">
                   <div className="mb-4 md:mb-0">
-                    <img className="w-24 h-6" alt="One child logo" src="/attached_assets/90_992_1756989322896.png" />
+                    <img className="w-24 h-6" alt="One child logo" src="/attached_assets/90_992_1756990716068.png" />
                   </div>
                   <div className="text-center md:text-right">
                     <p className="text-sm text-gray-300">
